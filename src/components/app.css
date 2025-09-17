@@ -1,0 +1,89 @@
+
+.Container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #f9fafb;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+.Input-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.Input-box input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.Input-box button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.Input-box button:hover {
+  background: #1e40af;
+}
+.Note-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.Note-list li {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  padding: 12px 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.Note-list li span {
+  flex: 1;
+  font-size: 16px;
+  color: #374151;
+}
+.Note-list li button {
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.3s;
+}
+
+.Note-list li button:hover {
+  background: #059669;
+}
+
+.Note-list li button:nth-of-type(2) {
+  background: #ef4444;
+}
+
+.Note-list li button:nth-of-type(2):hover {
+  background: #b91c1c;
+}
+
+
+.Note-list li input[type="checkbox"] {
+  transform: scale(1.2);
+  cursor: pointer;
+}
